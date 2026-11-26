@@ -1,3 +1,6 @@
+ site est en ligne sur https://vbenji23.github.io/chefdoeuvre/
+
+
 # Japon Manga
 
 Site web statique (HTML/CSS/JavaScript) qui fait découvrir le Japon à travers les mangas : présentation de séries, culture, cuisine, voyage, vidéos d'animes et QCM interactifs.
