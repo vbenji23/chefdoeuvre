@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>QCM - L'Attaque des Titans</title>
+    <link rel="stylesheet" href="style.css">
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -63,6 +64,15 @@
     </style>
 </head>
 <body>
+    <nav class="site-nav">
+        <a href="index.html">Accueil</a>
+        <a href="manga.html">Manga</a>
+        <a href="culturejaponmanga.html">Culture</a>
+        <a href="cuisine_manga.html">Cuisine</a>
+        <a href="voyagemangajapon.html">Voyage</a>
+        <a href="video_anime_manga.html">Vidéos</a>
+        <a href="contact_japmanga.html">Contact</a>
+    </nav>
     <header>
         <h1>QCM - L'Attaque des Titans</h1>
     </header>
@@ -102,7 +112,7 @@
             const correctAnswers = ['a', 'a', 'b'];
             let correctCount = 0;
             for (let i = 0; i < correctAnswers.length; i++) {
-                if (answers[i] === correctAnswers[i]) {
+                if (formData.get("q" + (i + 1)) === correctAnswers[i]) {
                     correctCount++;
                 }
             }
@@ -113,5 +123,3 @@
     </script>
 </body>
 </html>
-
-
